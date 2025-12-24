@@ -1,0 +1,21 @@
+<section class="nuestros-beneficios">
+  <div class="container">
+    <div class="nb-content">
+      <div class="nb-left">
+        <h2>{{ benefitsContent.title }}<br><span class="highlight-green">{{ benefitsContent.titleHighlight }}</span></h2>
+        <div class="nb-image">
+          <img src="https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=400" alt="Beneficios">
+        </div>
+      </div>
+      <div class="nb-right">
+        <div class="nb-item" *ngFor="let beneficio of beneficios">
+          <i class="fas fa-check"></i>
+          <div>
+            <h4>{{ beneficio.titulo }}</h4>
+            <p>{{ beneficio.descripcion }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

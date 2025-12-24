@@ -1,0 +1,25 @@
+<header class="header" [class.scrolled]="isScrolled">
+  <div class="header-top">
+    <p>Conoce la solución de salud digital más completa de América Latina para empresas e instituciones</p>
+  </div>
+  <nav class="navbar">
+    <div class="container">
+      <a routerLink="/" class="logo">
+        <img src="assets/images/BoxDoc.png" alt="BoxDoc Logo">
+      </a>
+      <ul class="nav-menu" [class.show-mobile]="mobileMenuOpen">
+        <li><a routerLink="/para-empresas">Para empresas <i class="fas fa-chevron-down"></i></a></li>
+        <li><a href="#">Productos <i class="fas fa-chevron-down"></i></a></li>
+        <li><a href="#">Aliados <i class="fas fa-chevron-down"></i></a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="hamburger" (click)="toggleMobileMenu()">
+          <i class="fas fa-bars"></i>
+        </button>
+        <a routerLink="/login" class="btn-login">Ingresar</a>
+        <a href="#" class="btn-app">Colón app</a>
+      </div>
+    </div>
+  </nav>
+</header>

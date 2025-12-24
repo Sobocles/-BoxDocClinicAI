@@ -1,0 +1,237 @@
+// Variables
+$primary-purple: #6B21A8;
+$primary-teal: #14B8A6;
+$dark-gray: #1F2937;
+$light-gray: #6B7280;
+$white: #FFFFFF;
+$orange: #F97316;
+$light-bg: #F9FAFB;
+
+.metrics-section {
+  padding: 60px 24px;
+  background: $white;
+}
+
+.metrics-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+// Tabs
+.metrics-tabs {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 40px;
+  border-bottom: 2px solid #E5E7EB;
+  padding-bottom: 16px;
+
+  .tab-btn {
+    background: none;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: $light-gray;
+    cursor: pointer;
+    padding: 8px 0;
+    position: relative;
+    transition: color 0.3s;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -18px;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: $primary-purple;
+      transform: scaleX(0);
+      transition: transform 0.3s;
+    }
+
+    &:hover {
+      color: $primary-purple;
+    }
+
+    &.active {
+      color: $primary-purple;
+      font-weight: 600;
+
+      &::after {
+        transform: scaleX(1);
+      }
+    }
+  }
+}
+
+// Metrics Grid
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.metric-card {
+  padding: 24px;
+  border-radius: 16px;
+  background: $white;
+  border: 1px solid #E5E7EB;
+  transition: all 0.3s;
+
+  &:hover {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    border-color: $primary-purple;
+  }
+
+  .metric-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .metric-info {
+    flex: 1;
+  }
+
+  .metric-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: $light-gray;
+    margin: 0 0 8px;
+  }
+
+  .metric-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: $primary-purple;
+    margin: 0 0 4px;
+  }
+
+  .metric-description {
+    font-size: 13px;
+    color: $light-gray;
+    margin: 0 0 12px;
+  }
+
+  .metric-link {
+    font-size: 13px;
+    color: $primary-purple;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+
+    &:hover {
+      color: darken($primary-purple, 15%);
+      text-decoration: underline;
+    }
+  }
+
+  .metric-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    &.heart {
+      background: linear-gradient(135deg, #FDF2F8, #FCE7F3);
+      color: #EC4899;
+    }
+
+    &.calendar {
+      background: linear-gradient(135deg, #EEF2FF, #E0E7FF);
+      color: #6366F1;
+    }
+
+    &.chart {
+      background: linear-gradient(135deg, #ECFDF5, #D1FAE5);
+      color: #10B981;
+    }
+
+    &.clock {
+      background: linear-gradient(135deg, #FEF3C7, #FDE68A);
+      color: #F59E0B;
+    }
+
+    &.map {
+      background: linear-gradient(135deg, #DBEAFE, #BFDBFE);
+      color: #3B82F6;
+    }
+
+    &.star {
+      background: linear-gradient(135deg, #FEF2F2, #FEE2E2);
+      color: #EF4444;
+    }
+  }
+}
+
+// Categories Grid
+.categories-grid {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+
+  .category-btn {
+    padding: 12px 24px;
+    border-radius: 50px;
+    border: 2px solid #E5E7EB;
+    background: $white;
+    font-size: 14px;
+    font-weight: 500;
+    color: $dark-gray;
+    cursor: pointer;
+    transition: all 0.3s;
+
+    &:hover {
+      border-color: $primary-purple;
+      color: $primary-purple;
+    }
+
+    &.active {
+      background: $primary-purple;
+      border-color: $primary-purple;
+      color: $white;
+    }
+  }
+}
+
+// Responsive
+@media (max-width: 992px) {
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .metrics-section {
+    padding: 40px 16px;
+  }
+
+  .metrics-tabs {
+    justify-content: center;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .categories-grid {
+    flex-direction: column;
+    align-items: center;
+
+    .category-btn {
+      width: 100%;
+      max-width: 300px;
+    }
+  }
+}

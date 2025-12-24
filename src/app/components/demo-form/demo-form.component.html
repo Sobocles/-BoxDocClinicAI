@@ -1,0 +1,103 @@
+<section class="demo-section" id="demo">
+  <div class="demo-container">
+    <!-- Left Content -->
+    <div class="demo-content">
+      <div class="demo-visual">
+        <!-- Phone mockup decoration -->
+        <div class="phone-mockup">
+          <div class="phone-screen"></div>
+        </div>
+
+        <!-- Floating elements -->
+        <div class="floating-element doctor">
+          <div class="avatar"></div>
+        </div>
+      </div>
+
+      <h2 class="demo-title">
+        ¡Agenda una
+        <span class="highlight">demo</span> ahora!
+      </h2>
+      <p class="demo-description">
+        Somos partners en el diseño<br>
+        del cuidado<br>
+        y bienestar de personas y<br>
+        empresas.
+      </p>
+
+      <!-- Stats Badge -->
+      <div class="stats-badge">
+        <span class="stats-label">Clientes Felices</span>
+        <span class="stats-value">+95%</span>
+      </div>
+    </div>
+
+    <!-- Right Content - Form -->
+    <div class="demo-form-wrapper">
+      <form [formGroup]="demoForm" (ngSubmit)="onSubmit()" class="demo-form">
+        <div class="form-group">
+          <label for="nombreCompleto">Nombre completo*</label>
+          <input
+            type="text"
+            id="nombreCompleto"
+            formControlName="nombreCompleto"
+            placeholder="">
+        </div>
+
+        <div class="form-group">
+          <label for="correo">Correo*</label>
+          <span class="input-hint">Por favor colocar correo institucional</span>
+          <input
+            type="email"
+            id="correo"
+            formControlName="correo"
+            placeholder="">
+        </div>
+
+        <div class="form-group">
+          <label for="telefono">Número de teléfono*</label>
+          <input
+            type="tel"
+            id="telefono"
+            formControlName="telefono"
+            placeholder="">
+        </div>
+
+        <div class="form-group">
+          <label for="nombreEmpresa">Nombre de la empresa*</label>
+          <input
+            type="text"
+            id="nombreEmpresa"
+            formControlName="nombreEmpresa"
+            placeholder="">
+        </div>
+
+        <div class="form-group">
+          <label for="numeroColaboradores">Número de colaboradores*</label>
+          <input
+            type="text"
+            id="numeroColaboradores"
+            formControlName="numeroColaboradores"
+            placeholder="">
+        </div>
+
+        <div class="form-group">
+          <label for="contacto">¿Cómo te gustaría ser contactado?*</label>
+          <select id="contacto" formControlName="contacto">
+            <option *ngFor="let option of contactOptions" [value]="option.value">
+              {{ option.label }}
+            </option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-submit">
+          Enviar
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Background decorations -->
+  <div class="bg-decoration top"></div>
+  <div class="bg-decoration bottom"></div>
+</section>

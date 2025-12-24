@@ -1,0 +1,23 @@
+<section class="hero">
+  <video
+    #heroVideo
+    class="hero-video"
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="metadata">
+    <source [src]="videoSource" type="video/mp4">
+    Tu navegador no soporta el elemento de video.
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>{{ heroContent.title }} <span class="highlight">{{ heroContent.titleHighlight }}</span> {{ heroContent.titleEnd }}</h1>
+    <p class="hero-subtitle">{{ heroContent.subtitle }}</p>
+  </div>
+  <div class="hero-controls">
+    <button class="control-btn" (click)="toggleVideoPlayback()" title="Reproducir/Pausar video">
+      <i [class]="isVideoPlaying ? 'fas fa-pause' : 'fas fa-play'"></i>
+    </button>
+  </div>
+</section>

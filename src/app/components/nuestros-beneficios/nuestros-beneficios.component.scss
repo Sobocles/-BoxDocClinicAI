@@ -1,0 +1,80 @@
+.nuestros-beneficios {
+  padding: 100px 0;
+  background: var(--white);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.nb-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.nb-left {
+  h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 30px;
+  }
+}
+
+.highlight-green {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  color: #00C9A7;
+}
+
+.nb-image img {
+  border-radius: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  width: 100%;
+}
+
+.nb-right {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.nb-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+
+  i {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #00C9A7 0%, #0B8A8A 100%);
+    border-radius: 50%;
+    color: var(--white);
+    font-size: 16px;
+  }
+
+  h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #1A1F36;
+  }
+
+  p {
+    font-size: 14px;
+    color: #6B7280;
+  }
+}
+
+@media (max-width: 1024px) {
+  .nb-content {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,29 @@
+<div class="language-selector-floating">
+  <button
+    class="lang-btn"
+    (click)="toggleDropdown()"
+    [attr.aria-label]="'Seleccionar idioma'">
+    <span class="flag">{{ currentLang === 'es' ? '🇪🇸' : '🇺🇸' }}</span>
+    <span class="lang-text">{{ currentLang === 'es' ? 'ES' : 'EN' }}</span>
+    <i class="fas fa-chevron-down" [class.rotate]="isDropdownOpen"></i>
+  </button>
+
+  <div class="lang-dropdown" [class.show]="isDropdownOpen">
+    <button
+      class="lang-option"
+      (click)="selectLanguage('es')"
+      [class.active]="currentLang === 'es'">
+      <span class="flag">🇪🇸</span>
+      <span>Español</span>
+      <i class="fas fa-check" *ngIf="currentLang === 'es'"></i>
+    </button>
+    <button
+      class="lang-option"
+      (click)="selectLanguage('en')"
+      [class.active]="currentLang === 'en'">
+      <span class="flag">🇺🇸</span>
+      <span>English</span>
+      <i class="fas fa-check" *ngIf="currentLang === 'en'"></i>
+    </button>
+  </div>
+</div>

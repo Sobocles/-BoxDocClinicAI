@@ -1,0 +1,17 @@
+<section class="impacto">
+  <div class="impacto-bg"></div>
+  <div class="container">
+    <div class="impacto-content">
+      <div class="impacto-text">
+        <h2>Nuestro<br><span class="highlight-green">impacto</span><br><em>y alcance</em><br>regional</h2>
+        <a href="#" class="btn-outline">Agenda una cita</a>
+      </div>
+      <div class="impacto-stats">
+        <div class="stat" *ngFor="let stat of stats">
+          <span class="stat-number" #statNumber>{{ stat.number }}</span>
+          <span class="stat-label">{{ stat.label }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

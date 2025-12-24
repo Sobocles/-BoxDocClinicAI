@@ -1,0 +1,32 @@
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="#" class="footer-logo">
+          <span class="logo-boc">Boc</span><span class="logo-doc">Doc</span>
+        </a>
+        <p>{{ footerContent.description }}</p>
+        <div class="social-links">
+          <a href="#" *ngFor="let social of socialLinks">
+            <i [class]="social.icono"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col" *ngFor="let column of footerColumns">
+        <h4>{{ column.titulo }}</h4>
+        <ul>
+          <li *ngFor="let link of column.links">
+            <a [href]="link.url">{{ link.texto }}</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>{{ footerContent.copyright }}</p>
+      <div class="footer-links">
+        <a href="#">{{ footerContent.privacyPolicy }}</a>
+        <a href="#">{{ footerContent.terms }}</a>
+      </div>
+    </div>
+  </div>
+</footer>

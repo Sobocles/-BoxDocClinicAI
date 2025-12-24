@@ -1,0 +1,19 @@
+<section class="plataforma">
+  <div class="container">
+    <div class="plataforma-content">
+      <div class="plataforma-text">
+        <h3>{{ platformContent.subtitle }}</h3>
+        <h2><span class="highlight-purple">{{ platformContent.title }}</span></h2>
+        <p>{{ platformContent.description }}</p>
+        <ul class="features-list">
+          <li *ngFor="let feature of platformContent.features">
+            <i class="fas fa-check-circle"></i> {{ feature }}
+          </li>
+        </ul>
+      </div>
+      <div class="plataforma-img">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=500" alt="Plataforma Digital">
+      </div>
+    </div>
+  </div>
+</section>

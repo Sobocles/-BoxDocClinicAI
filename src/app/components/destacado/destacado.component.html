@@ -1,0 +1,17 @@
+<section class="destacado">
+  <div class="container">
+    <h2>Destacado<span class="highlight-purple">por</span></h2>
+    <div class="destacado-tabs">
+      <button
+        *ngFor="let tab of tabs"
+        class="tab"
+        [class.active]="activeTab === tab"
+        (click)="activeTab = tab">
+        {{ tab }}
+      </button>
+    </div>
+    <div class="destacado-logos">
+      <div class="destacado-logo" *ngFor="let logo of logos">{{ logo }}</div>
+    </div>
+  </div>
+</section>

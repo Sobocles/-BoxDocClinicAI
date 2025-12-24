@@ -1,0 +1,19 @@
+<section class="servicios">
+  <div class="container">
+    <div class="servicios-header">
+      <h2>{{ servicesContent.title }}<br><span class="highlight-italic">{{ servicesContent.titleHighlight }}</span></h2>
+      <div class="servicios-desc">
+        <p>{{ servicesContent.description }}</p>
+      </div>
+    </div>
+    <div class="servicios-grid">
+      <div class="servicio-card" *ngFor="let servicio of servicios; let i = index" [style.animation-delay.ms]="i * 100">
+        <div class="card-img">
+          <img [src]="servicio.imagen" [alt]="servicio.badge">
+          <span class="card-badge">{{ servicio.badge }}</span>
+        </div>
+        <p>{{ servicio.descripcion }}</p>
+      </div>
+    </div>
+  </div>
+</section>

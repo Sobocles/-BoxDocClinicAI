@@ -1,0 +1,16 @@
+<section class="testimonios">
+  <div class="container">
+    <h2>Nuestros<br><span class="highlight-white">Testimonios</span></h2>
+    <div class="testimonio-card" [@fadeInOut]>
+      <div class="testimonio-quote">
+        <h3>{{ testimonios[currentIndex].titulo }}</h3>
+        <p>"{{ testimonios[currentIndex].texto }}"</p>
+        <a href="#" class="btn-testimonio">{{ testimonios[currentIndex].empresa }}</a>
+      </div>
+    </div>
+    <div class="testimonio-nav">
+      <button (click)="prevTestimonio()"><i class="fas fa-chevron-left"></i></button>
+      <button (click)="nextTestimonio()"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>

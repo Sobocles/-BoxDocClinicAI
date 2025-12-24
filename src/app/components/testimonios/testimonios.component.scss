@@ -1,0 +1,87 @@
+.testimonios {
+  padding: 100px 0;
+  background: #0F1419;
+  text-align: center;
+
+  h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 50px;
+  }
+}
+
+.highlight-white {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.testimonio-card {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  padding: 50px;
+  background: linear-gradient(135deg, #7C3AED 0%, #5B21B6 100%);
+  border-radius: 24px;
+  text-align: center;
+}
+
+.testimonio-quote {
+  h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.9);
+    font-style: italic;
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+}
+
+.btn-testimonio {
+  display: inline-block;
+  padding: 12px 28px;
+  background: var(--white);
+  color: #7C3AED;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.testimonio-nav {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+
+  button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    background: transparent;
+    color: var(--white);
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: var(--white);
+      color: #0F1419;
+    }
+  }
+}

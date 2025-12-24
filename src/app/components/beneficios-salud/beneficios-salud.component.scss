@@ -1,0 +1,94 @@
+.beneficios-salud {
+  padding: 100px 0;
+  background: #F7F8FA;
+  text-align: center;
+
+  h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+}
+
+.highlight-green {
+  color: #00C9A7;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.beneficios-subtitle {
+  font-size: 16px;
+  color: #6B7280;
+  max-width: 600px;
+  margin: 0 auto 50px;
+}
+
+.beneficios-icons {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 50px;
+}
+
+.beneficio-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  i {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #7C3AED 0%, #5B21B6 100%);
+    border-radius: 50%;
+    font-size: 32px;
+    color: var(--white);
+  }
+
+  span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1A1F36;
+  }
+}
+
+.beneficios-features {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  i {
+    color: #00C9A7;
+    font-size: 20px;
+  }
+
+  span {
+    font-size: 14px;
+    color: #1A1F36;
+  }
+}
+
+@media (max-width: 768px) {
+  .beneficios-icons {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .beneficios-features {
+    flex-direction: column;
+    gap: 20px;
+  }
+}

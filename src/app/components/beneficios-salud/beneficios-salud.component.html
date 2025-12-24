@@ -1,0 +1,20 @@
+<section class="beneficios-salud">
+  <div class="container">
+    <h2>Beneficios en Salud y Bienestar<br><span class="highlight-green">flexible para tus colaboradores</span></h2>
+    <p class="beneficios-subtitle">Simplificamos el acceso a la salud y el bienestar de todos los peruanos con Wallet Integral de salud.</p>
+
+    <div class="beneficios-icons">
+      <div class="beneficio-icon" *ngFor="let beneficio of beneficiosIcons">
+        <i [class]="beneficio.icono"></i>
+        <span>{{ beneficio.nombre }}</span>
+      </div>
+    </div>
+
+    <div class="beneficios-features">
+      <div class="feature" *ngFor="let feature of features">
+        <i class="fas fa-check-circle"></i>
+        <span>{{ feature }}</span>
+      </div>
+    </div>
+  </div>
+</section>

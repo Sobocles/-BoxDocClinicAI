@@ -1,0 +1,21 @@
+<section class="programas">
+  <div class="container">
+    <div class="programas-content">
+      <div class="programas-left">
+        <div class="programas-header">
+          <h3>Conoce nuestros</h3>
+          <h2><span class="underline-purple">Servicios y programas</span></h2>
+        </div>
+        <div class="programas-list">
+          <div class="programa-item" *ngFor="let programa of programas">
+            <h4>{{ programa.titulo }}</h4>
+            <p>{{ programa.descripcion }}</p>
+          </div>
+        </div>
+      </div>
+      <div class="programas-img">
+        <img src="assets/images/abuelo.png" alt="Servicios">
+      </div>
+    </div>
+  </div>
+</section>
